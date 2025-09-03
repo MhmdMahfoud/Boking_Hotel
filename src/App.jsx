@@ -3,8 +3,10 @@ import React from 'react'
 function App() {
   return (
    <>
-   <p>ho</p>
+   <p className='bg-amber-300'>ho</p>
+
    </>
+
   )
 }
 
