@@ -3,4 +3,18 @@
 @import "tailwindcss";
 *{
     font-family: Outfit;
+   
+
+}
+button{
+    background: #e89755;
+    padding: 8px;
+    border-radius: 15px;
+    color: white;
+    width: 120px;
+    font-size: 17px;
+    cursor: pointer;
+}
+button:hover{
+    background-color:#686644;
 }
