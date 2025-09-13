@@ -1,7 +1,6 @@
 import React from 'react'
-import hotel_2 from "../../src/assets/Hotel_Bac.png"
-// import { UserButton } from '@
-// /clerk-react'
+import pic from "../assets/Hotel_Bac.png"
+import { UserButton } from '@clerk/clerk-react'
 
 function Hero() {
 
@@ -16,7 +15,7 @@ function Hero() {
   return (
     <div
       className=' relative flex flex-col items-center justify-center p-10 text-white bg-no-repeat bg-cover bg-center h-screen'
-      style={{ backgroundImage: `url(${hotel_2})` }}
+      style={{ backgroundImage: `url(${pic})` }}
     >
       
           <div className="absolute inset-0 bg-black opacity-60"></div>
@@ -40,7 +39,7 @@ function Hero() {
     <div>
       <label for="destination" class="block text-sm font-medium text-gray-700">Destination</label>
       <input list ="destination" type="text" name="destination" placeholder="e.g., Istanbul, Paris..."
-        class="mt-1 w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" />
+        class="mt-1 w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 text-black"   />
         <datalist id='destination'>
         {cities?.map((city,index)=>(
             <option value={city} key={index}/>
@@ -53,7 +52,7 @@ function Hero() {
       <div>
         <label for="checkin" class="block text-sm font-medium text-gray-700">Check-in</label>
         <input type="date" id="checkin" name="checkin"
-          class="mt-1 w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" />
+          class="mt-1 w-full px-4 py-2 border text-black border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" />
       </div>
       <div>
         <label for="checkout" class="block text-sm font-medium text-gray-700">Check-out</label>
@@ -66,12 +65,12 @@ function Hero() {
       <div>
         <label for="guests" class="block text-sm font-medium text-gray-700">Guests</label>
         <input type="number" id="guests" name="guests" min="1" max="10" value="1"
-          class="mt-1 w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" />
+          class="mt-1 w-full px-4 py-2 border text-black border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" />
       </div>
       <div>
         <label for="rooms" class="block text-sm font-medium text-gray-700">Rooms</label>
         <input type="number" id="rooms" name="rooms" min="1" max="5" value="1"
-          class="mt-1 w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" />
+          class="mt-1 w-full px-4 py-2  text-black border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" />
       </div>
     </div>
 
